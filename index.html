@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FilaMinter — Recycle 3D Printer Waste into Filament</title>
+<meta name="description" content="FilaMinter turns 3D printing scrap into new, high-quality filament. Save money, reduce waste, and print sustainably." />
+<meta name="theme-color" content="#001f54" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+--bg: #b3e5fc; /* baby blue background */
+--text: #222;
+--accent: #001f54; /* navy blue */
+--muted: #555;
+--radius: 12px;
+font-family: "Inter", sans-serif;
+}
+
+body {
+margin: 0;
+padding: 20px;
+background-color: var(--bg);
+color: var(--text);
+line-height: 1.6;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-bottom: 10px;
+border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+font-size: 26px;
+font-weight: 800;
+color: var(--accent);
+}
+
+nav a {
+margin: 0 10px;
+text-decoration: none;
+color: var(--accent);
+font-weight: 600;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+.hero {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+margin-top: 30px;
+gap: 20px;
+}
+
+.hero-text {
+flex: 1;
+min-width: 280px;
+}
+
+.hero h1 {
+font-size: 32px;
+margin-bottom: 10px;
+color: var(--accent);
+}
+
+.hero p {
+max-width: 500px;
+color: var(--muted);
+}
+
+.buttons a {
+display: inline-block;
+margin-right: 10px;
+padding: 10px 16px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: 600;
+}
+
+.btn-primary {
+background-color: var(--accent);
+color: white;
+}
+
+.btn-outline {
+border: 2px solid var(--accent);
+color: var(--accent);
+}
+
+/* Carousel */
+.carousel {
+position: relative;
+max-width: 500px;
+border-radius: var(--radius);
+overflow: hidden;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.carousel img {
+width: 100%;
+display: none;
+}
+
+.carousel img.active {
+display: block;
+}
+
+.carousel button {
+position: absolute;
+top: 50%;
+transform: translateY(-50%);
+background: rgba(255, 255, 255, 0.6);
+border: none;
+font-size: 22px;
+font-weight: bold;
+cursor: pointer;
+padding: 6px 10px;
+border-radius: 50%;
+}
+
+.carousel button:hover {
+background: white;
+}
+
+.carousel .prev { left: 10px; }
+.carousel .next { right: 10px; }
+
+.features {
+margin-top: 40px;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 20px;
+}
+
+.feature {
+background: white;
+padding: 20px;
+border-radius: var(--radius);
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+
+section h2 {
+color: var(--accent);
+}
+
+footer {
+margin-top: 40px;
+text-align: center;
+color: var(--muted);
+border-top: 1px solid rgba(0, 0, 0, 0.1);
+padding-top: 10px;
+font-size: 14px;
+}
+
+video {
+display: block;
+margin-top: 20px;
+width: 100%;
+max-width: 640px;
+border-radius: var(--radius);
+box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+</style>
+</head>
+
+<body>
+<header>
+<div class="logo">FilaMinter</div>
+<nav>
+<a href="#how">How It Works</a>
+<a href="#features">Features</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Turn 3D Printer Waste into Filament — Automatically</h1>
+<p>FilaMinter recycles failed prints and waste material into fresh filament, saving up to 70% of your material cost while reducing plastic waste.</p>
+
+<div class="buttons">
+<a href="#how" class="btn-primary">See How It Works</a>
+<a href="#pricing" class="btn-outline">Preorder Now</a>
+</div>
+</div>
+
+<!-- Image Carousel -->
+<div class="carousel">
+<img src="HEIF Image.png" class="active" alt="FilaMinter device front view">
+<img src="HEIF Image 2.png" alt="FilaMinter device side view">
+<button class="prev" onclick="changeSlide(-1)">‹</button>
+<button class="next" onclick="changeSlide(1)">›</button>
+</div>
+</section>
+
+<section id="features" class="features">
+<div class="feature">
+<h3>♻️ Saves Material Cost</h3>
+<p>Reclaim up to 70% of wasted filament and reduce expenses.</p>
+</div>
+<div class="feature">
+<h3>🧠 Smart Quality Control</h3>
+<p>Ensures consistent filament diameter with automated checks.</p>
+</div>
+<div class="feature">
+<h3>🔌 Plug & Play</h3>
+<p>Works seamlessly with PLA, PETG, and ABS filaments.</p>
+</div>
+</section>
+
+<section id="how" style="margin-top: 50px;">
+<h2>How It Works</h2>
+<ol>
+<li>Collect failed prints and scraps</li>
+<li>Shred & dry material</li>
+<li>Extrude and cool filament</li>
+<li>Spool and print again!</li>
+</ol>
+
+<!-- Embedded video -->
+<video controls>
+<source src="printervid.mp4" type="video/mp4">
+Your browser does not support HTML5 video.
+</video>
+</section>
+
+<footer>
+© 2025 FilaMinter — Closing the loop on 3D printing waste.
+</footer>
+
+<script>
+// Simple image carousel logic
+let slideIndex = 0;
+const slides = document.querySelectorAll('.carousel img');
+
+function showSlide(index) {
+slides.forEach((img, i) => {
+img.classList.toggle('active', i === index);
+});
+}
+
+function changeSlide(n) {
+slideIndex = (slideIndex + n + slides.length) % slides.length;
+showSlide(slideIndex);
+}
+</script>
+</body>
+</html>
